@@ -54,7 +54,7 @@ class EventService(BaseModel):
     agreed: bool
     isValid: bool
     requestedDate: datetime
-    comment: str
+    comment: str | None = None
     counter: int
     allowChat: bool
 
